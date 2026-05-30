@@ -1,0 +1,242 @@
+{
+  "main": {
+    "id": "1f537b8c587152b7",
+    "type": "split",
+    "children": [
+      {
+        "id": "8d8f11574c7744aa",
+        "type": "tabs",
+        "dimension": 39.42307692307692,
+        "children": [
+          {
+            "id": "03bf26bd44b27607",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "1-tài liệu/ATHDH-Chuong 1 - Tong quan ve AT-HDH.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "ATHDH-Chuong 1 - Tong quan ve AT-HDH"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fc466f7cd383482f",
+        "type": "tabs",
+        "dimension": 60.57692307692307,
+        "children": [
+          {
+            "id": "bc3f0cd4f9ec9b78",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "slide/reference monitor.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "reference monitor"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8c4d025fb0b10108",
+    "type": "split",
+    "children": [
+      {
+        "id": "a87c1c4c18145d89",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "35a67487ee4c9143",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "cf5c90a926f97676",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#sql",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7a1fbe2829098bfa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 267.5
+  },
+  "right": {
+    "id": "46d537e6b1c9f82a",
+    "type": "split",
+    "children": [
+      {
+        "id": "3808726dc222e10a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a423e747bb8287a2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "SQL injection/các bước thu thập thông tin về csdl.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of các bước thu thập thông tin về csdl"
+            }
+          },
+          {
+            "id": "5678013efca81752",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "SSRF/Blind SSRF là gì, kịch bản tấn công.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Blind SSRF là gì, kịch bản tấn công"
+            }
+          },
+          {
+            "id": "b011b4d6f8790a7f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "SSRF/Blind SSRF là gì, kịch bản tấn công.md",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Blind SSRF là gì, kịch bản tấn công"
+            }
+          },
+          {
+            "id": "985d970d278cfbfc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 304.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "bc3f0cd4f9ec9b78",
+  "lastOpenFiles": [
+    "slide/0 tổng hợp.md",
+    "slide/hệ thống bảo vệ bắt buộc.md",
+    "slide/CPL, RPL,DPL.md",
+    "slide/reference monitor.md",
+    "slide/mục tiêu an toàn.md",
+    "1-tài liệu/ATHDH-Chuong 1 - Tong quan ve AT-HDH.pdf",
+    "0-asset/Pasted Image 20260530110037_759.png",
+    "0-asset/Pasted Image 20260530104001_601.png",
+    "0-asset/Pasted Image 20260530102648_376.png",
+    "1-tài liệu/An toàn hệ điều hành - 2017.pdf",
+    "0-asset/Pasted Image 20260530083150_722.png",
+    "1-tài liệu/ATHDH-Chuong 5 - Danh gia an toan HDH.pdf",
+    "slide/bảo vệ đoạn nhớ.md",
+    "slide/quản lý chương trình người dùng.md",
+    "slide/window.md",
+    "slide/mô hình an toàn.md",
+    "slide/mô hình máy trạng thái.md",
+    "slide/mô hình Harríon-Ruzzo-Ullman.md",
+    "slide/mô hình luồng thông tin.md",
+    "1-tài liệu/ATHDH-Chuong 4 - Cac mo hinh an toan HDH.pdf",
+    "1-tài liệu/ATHDH-Chuong 2 - Cac co che an toan phan cung.pdf",
+    "1-tài liệu/ATHDH-Chuong 3 - An toan cac DV co ban cua HDH.pdf",
+    "1-tài liệu",
+    "New folder",
+    "slide/mô hình bella-bulla.md",
+    "slide/mô hình clark -wilson.md",
+    "0-asset/Pasted Image 20260529214235_444.png",
+    "0-asset/Pasted Image 20260529214212_577.png",
+    "0-asset/Pasted Image 20260529214157_595.png",
+    "0-asset/Pasted Image 20260529214136_240.png",
+    "0-asset/Pasted Image 20260529214116_375.png",
+    "0-asset/Pasted Image 20260529214100_860.png",
+    "slide/mô hình biba.md",
+    "slide/cổng ngắt (gate descriptor).md",
+    "slide/module an toàn cho linux.md",
+    "slide/linux secủity module.md",
+    "slide/TPM-module nền tảng tính toán tin cậy.md",
+    "slide/Khởi động an toàn với TPM.md",
+    "slide/segment selector.md",
+    "slide/nhân scomp.md",
+    "slide/linux.md",
+    "slide/quá trình mã hóa với TPM.md",
+    "slide/segment descriptor.md",
+    "0-asset",
+    "0_Excalidraw/font/font/Fz-Fragrant.otf",
+    "red/Untitled.canvas",
+    "Untitled.canvas"
+  ]
+}
