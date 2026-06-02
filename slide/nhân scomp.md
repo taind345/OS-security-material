@@ -6,7 +6,6 @@ Dưới đây là phần giải thích trực quan, bóc tách các ý chính c�
 
 SCOMP chia hệ thống thành các khu vực với mức độ đặc quyền giảm dần (bảo vệ phân lớp), được phần cứng kiểm soát nghiêm ngặt:
 
-Plaintext
 
 ```
 [ Không gian người dùng (Ứng dụng) ] ➔ Dân thường (Chỉ được dùng thư viện để xin phép)

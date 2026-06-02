@@ -4,39 +4,49 @@
     "type": "split",
     "children": [
       {
-        "id": "8d8f11574c7744aa",
+        "id": "8842cd6ebf8d0966",
         "type": "tabs",
-        "dimension": 39.42307692307692,
         "children": [
           {
-            "id": "03bf26bd44b27607",
+            "id": "b8f620451a658db2",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "1-tài liệu/ATHDH-Chuong 1 - Tong quan ve AT-HDH.pdf"
+                "file": "1-tài liệu/ATHDH-Chuong 3 - An toan cac DV co ban cua HDH.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "ATHDH-Chuong 1 - Tong quan ve AT-HDH"
+              "title": "ATHDH-Chuong 3 - An toan cac DV co ban cua HDH"
+            }
+          },
+          {
+            "id": "a9fc617e0a61186a",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "slide/0 tổng hợp.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "0 tổng hợp"
             }
           }
         ]
       },
       {
-        "id": "fc466f7cd383482f",
+        "id": "cc8d214bfeaa3e8c",
         "type": "tabs",
-        "dimension": 60.57692307692307,
         "children": [
           {
-            "id": "bc3f0cd4f9ec9b78",
+            "id": "68caa0e966588ff6",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "slide/reference monitor.md"
+                "file": "slide/bảo vệ đoạn nhớ.md"
               },
               "icon": "excalidraw-icon",
-              "title": "reference monitor"
+              "title": "bảo vệ đoạn nhớ"
             }
           }
         ]
@@ -71,7 +81,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#sql",
+                "query": "MAC ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -112,13 +122,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "SQL injection/các bước thu thập thông tin về csdl.md",
+                "file": "slide/bảo vệ đoạn nhớ.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of các bước thu thập thông tin về csdl"
+              "title": "Outline of bảo vệ đoạn nhớ"
             }
           },
           {
@@ -127,12 +137,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "SSRF/Blind SSRF là gì, kịch bản tấn công.md",
+                "file": "slide/bảo vệ đoạn nhớ.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Blind SSRF là gì, kịch bản tấn công"
+              "title": "Outgoing links from bảo vệ đoạn nhớ"
             }
           },
           {
@@ -141,7 +151,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "SSRF/Blind SSRF là gì, kịch bản tấn công.md",
+                "file": "slide/bảo vệ đoạn nhớ.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -151,7 +161,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Blind SSRF là gì, kịch bản tấn công"
+              "title": "Backlinks for bảo vệ đoạn nhớ"
             }
           },
           {
@@ -169,7 +179,8 @@
               "title": "Tags"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -186,54 +197,57 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "bc3f0cd4f9ec9b78",
+  "active": "68caa0e966588ff6",
   "lastOpenFiles": [
-    "slide/0 tổng hợp.md",
-    "slide/hệ thống bảo vệ bắt buộc.md",
-    "slide/CPL, RPL,DPL.md",
-    "slide/reference monitor.md",
-    "slide/mục tiêu an toàn.md",
-    "1-tài liệu/ATHDH-Chuong 1 - Tong quan ve AT-HDH.pdf",
-    "0-asset/Pasted Image 20260530110037_759.png",
-    "0-asset/Pasted Image 20260530104001_601.png",
-    "0-asset/Pasted Image 20260530102648_376.png",
-    "1-tài liệu/An toàn hệ điều hành - 2017.pdf",
-    "0-asset/Pasted Image 20260530083150_722.png",
-    "1-tài liệu/ATHDH-Chuong 5 - Danh gia an toan HDH.pdf",
+    "1-tài liệu/ATHDH-Chuong 3 - An toan cac DV co ban cua HDH.pdf",
     "slide/bảo vệ đoạn nhớ.md",
-    "slide/quản lý chương trình người dùng.md",
+    "slide/0 tổng hợp.md",
+    "slide/ứng dụng của TPM.md",
+    "1-tài liệu/ATHDH-Chuong 5 - Danh gia an toan HDH.pdf",
+    "slide/TPM-module nền tảng tính toán tin cậy.md",
+    "slide/linux.md",
+    "slide/Khởi động an toàn với TPM.md",
+    "slide/quá trình mã hóa với TPM.md",
     "slide/window.md",
     "slide/mô hình an toàn.md",
-    "slide/mô hình máy trạng thái.md",
+    "slide/mô hình clark -wilson.md",
+    "slide/mô hình bella-bulla.md",
+    "slide/mô hình biba.md",
     "slide/mô hình Harríon-Ruzzo-Ullman.md",
-    "slide/mô hình luồng thông tin.md",
-    "1-tài liệu/ATHDH-Chuong 4 - Cac mo hinh an toan HDH.pdf",
+    "slide/mô hình máy trạng thái.md",
     "1-tài liệu/ATHDH-Chuong 2 - Cac co che an toan phan cung.pdf",
-    "1-tài liệu/ATHDH-Chuong 3 - An toan cac DV co ban cua HDH.pdf",
+    "slide/trust computing.md",
+    "slide/cổng ngắt (gate descriptor).md",
+    "slide/segment descriptor.md",
+    "slide/CPL, RPL,DPL.md",
+    "slide/segment selector.md",
+    "slide/quản lý tiến trinh.md",
+    "slide/quản lý chương trình người dùng.md",
+    "slide/câu lệnh đặc quyền.md",
+    "1-tài liệu/ATHDH-Chuong 4 - Cac mo hinh an toan HDH.pdf",
+    "slide/linux secủity module.md",
+    "slide/module an toàn cho linux.md",
+    "slide/lập trình .md",
+    "0-asset/Pasted Image 20260531185714_081.png",
+    "0-asset/Pasted Image 20260531184856_632.png",
+    "0-asset/Pasted Image 20260531183715_031.png",
+    "0-asset/Pasted Image 20260531183701_440.png",
+    "0-asset/Pasted Image 20260531183646_092.png",
+    "0-asset/Pasted Image 20260531183633_805.png",
+    "0-asset/Pasted Image 20260531162458_867.png",
+    "0-asset/Pasted Image 20260531162411_605.png",
+    "0-asset/Pasted Image 20260531161659_987.png",
+    "0-asset/Pasted Image 20260531161623_465.png",
+    "1-tài liệu/ATHDH-Chuong 1 - Tong quan ve AT-HDH.pdf",
+    "1-tài liệu/An toàn hệ điều hành - 2017.pdf",
     "1-tài liệu",
     "New folder",
-    "slide/mô hình bella-bulla.md",
-    "slide/mô hình clark -wilson.md",
-    "0-asset/Pasted Image 20260529214235_444.png",
-    "0-asset/Pasted Image 20260529214212_577.png",
-    "0-asset/Pasted Image 20260529214157_595.png",
-    "0-asset/Pasted Image 20260529214136_240.png",
-    "0-asset/Pasted Image 20260529214116_375.png",
-    "0-asset/Pasted Image 20260529214100_860.png",
-    "slide/mô hình biba.md",
-    "slide/cổng ngắt (gate descriptor).md",
-    "slide/module an toàn cho linux.md",
-    "slide/linux secủity module.md",
-    "slide/TPM-module nền tảng tính toán tin cậy.md",
-    "slide/Khởi động an toàn với TPM.md",
-    "slide/segment selector.md",
-    "slide/nhân scomp.md",
-    "slide/linux.md",
-    "slide/quá trình mã hóa với TPM.md",
-    "slide/segment descriptor.md",
     "0-asset",
     "0_Excalidraw/font/font/Fz-Fragrant.otf",
     "red/Untitled.canvas",
