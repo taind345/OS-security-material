@@ -6,6 +6,7 @@
       {
         "id": "8842cd6ebf8d0966",
         "type": "tabs",
+        "dimension": 42.668269230769226,
         "children": [
           {
             "id": "b8f620451a658db2",
@@ -36,17 +37,18 @@
       {
         "id": "cc8d214bfeaa3e8c",
         "type": "tabs",
+        "dimension": 57.331730769230774,
         "children": [
           {
-            "id": "68caa0e966588ff6",
+            "id": "65c5d5c0d11129ba",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "slide/bảo vệ đoạn nhớ.md"
+                "file": "slide/0 tổng hợp.md"
               },
               "icon": "excalidraw-icon",
-              "title": "bảo vệ đoạn nhớ"
+              "title": "0 tổng hợp"
             }
           }
         ]
@@ -106,7 +108,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 267.5
+    "width": 267.5,
+    "collapsed": true
   },
   "right": {
     "id": "46d537e6b1c9f82a",
@@ -122,13 +125,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "slide/bảo vệ đoạn nhớ.md",
+                "file": "slide/0 tổng hợp.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of bảo vệ đoạn nhớ"
+              "title": "Outline of 0 tổng hợp"
             }
           },
           {
@@ -137,12 +140,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "slide/bảo vệ đoạn nhớ.md",
+                "file": "slide/0 tổng hợp.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from bảo vệ đoạn nhớ"
+              "title": "Outgoing links from 0 tổng hợp"
             }
           },
           {
@@ -151,7 +154,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "slide/bảo vệ đoạn nhớ.md",
+                "file": "slide/0 tổng hợp.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -161,7 +164,7 @@
                 "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for bảo vệ đoạn nhớ"
+              "title": "Backlinks for 0 tổng hợp"
             }
           },
           {
@@ -203,17 +206,26 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "68caa0e966588ff6",
+  "active": "65c5d5c0d11129ba",
   "lastOpenFiles": [
-    "1-tài liệu/ATHDH-Chuong 3 - An toan cac DV co ban cua HDH.pdf",
-    "slide/bảo vệ đoạn nhớ.md",
-    "slide/0 tổng hợp.md",
-    "slide/ứng dụng của TPM.md",
-    "1-tài liệu/ATHDH-Chuong 5 - Danh gia an toan HDH.pdf",
-    "slide/TPM-module nền tảng tính toán tin cậy.md",
-    "slide/linux.md",
-    "slide/Khởi động an toàn với TPM.md",
     "slide/quá trình mã hóa với TPM.md",
+    "slide/0 tổng hợp.md",
+    "slide/khởi động an toàn với TPM -note.md",
+    "slide/an toàn đối với windows.md",
+    "1-tài liệu/ATHDH-Chuong 3 - An toan cac DV co ban cua HDH.pdf",
+    "0-asset/Pasted Image 20260602231313_087.png",
+    "0-asset/Pasted Image 20260602224436_222.png",
+    "0-asset/Pasted Image 20260602224411_132.png",
+    "0-asset/Pasted Image 20260602221555_617.png",
+    "slide/Khởi động an toàn với TPM.md",
+    "slide/TPM-module nền tảng tính toán tin cậy.md",
+    "slide/các chỉ trích với TPM.md",
+    "slide/ứng dụng của TPM.md",
+    "slide/bảo vệ bộ nhớ.md",
+    "slide/trust computing.md",
+    "slide/cổng ngắt (gate descriptor).md",
+    "1-tài liệu/ATHDH-Chuong 5 - Danh gia an toan HDH.pdf",
+    "slide/linux.md",
     "slide/window.md",
     "slide/mô hình an toàn.md",
     "slide/mô hình clark -wilson.md",
@@ -222,8 +234,6 @@
     "slide/mô hình Harríon-Ruzzo-Ullman.md",
     "slide/mô hình máy trạng thái.md",
     "1-tài liệu/ATHDH-Chuong 2 - Cac co che an toan phan cung.pdf",
-    "slide/trust computing.md",
-    "slide/cổng ngắt (gate descriptor).md",
     "slide/segment descriptor.md",
     "slide/CPL, RPL,DPL.md",
     "slide/segment selector.md",
@@ -232,18 +242,12 @@
     "slide/câu lệnh đặc quyền.md",
     "1-tài liệu/ATHDH-Chuong 4 - Cac mo hinh an toan HDH.pdf",
     "slide/linux secủity module.md",
-    "slide/module an toàn cho linux.md",
-    "slide/lập trình .md",
     "0-asset/Pasted Image 20260531185714_081.png",
     "0-asset/Pasted Image 20260531184856_632.png",
     "0-asset/Pasted Image 20260531183715_031.png",
     "0-asset/Pasted Image 20260531183701_440.png",
     "0-asset/Pasted Image 20260531183646_092.png",
     "0-asset/Pasted Image 20260531183633_805.png",
-    "0-asset/Pasted Image 20260531162458_867.png",
-    "0-asset/Pasted Image 20260531162411_605.png",
-    "0-asset/Pasted Image 20260531161659_987.png",
-    "0-asset/Pasted Image 20260531161623_465.png",
     "1-tài liệu/ATHDH-Chuong 1 - Tong quan ve AT-HDH.pdf",
     "1-tài liệu/An toàn hệ điều hành - 2017.pdf",
     "1-tài liệu",
